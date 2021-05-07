@@ -1,6 +1,6 @@
 #### Table of Contents  
 [Storage space](#disk-space)  
-[Useful alias commands](#alias-commands)  
+[Useful commands](#useful-bash-commands)  
 [Cloning UaMITgcm](#cloning-uamitgcm)
 
 ***
@@ -14,8 +14,8 @@ You might find it useful to add a symbolic link to your `/work` partition in you
 
 ***
 
-# Alias commands
-Consider adding the following shortcuts to your `$HOME/.bashrc` file
+# Useful bash commands
+Consider adding the following variables and shortcuts to your `$HOME/.bashrc` file
 * A shortcut to access the top directory of the work partition:  
 `export WORK=/home/n02/n02/$LOGNAME/work`
 
