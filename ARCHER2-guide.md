@@ -1,6 +1,6 @@
 #### Table of Contents  
 [Storage space](#disk-space)  
-[Useful commands](#useful-bash-commands)  
+[Useful bash commands](#useful-bash-commands)  
 [Cloning UaMITgcm](#cloning-uamitgcm)
 
 ***
