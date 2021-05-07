@@ -1,4 +1,4 @@
-##### Table of Contents  
+# Table of Contents  
 [ARCHER2 /home and /work partitions](#disk-space)  
 [useful alias commands](#alias-commands)  
 [cloning UaMITgcm](#cloning-uamitgcm)
