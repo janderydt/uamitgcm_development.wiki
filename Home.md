@@ -1,6 +1,6 @@
 Welcome to the UaMITgcm_development wiki!
 
-Experiments in development:
-AS_PROPHET_999
+* Experiments in development:
+** AS_PROPHET_999
 
-Getting started with ARCHER2
+* Getting started with ARCHER2
