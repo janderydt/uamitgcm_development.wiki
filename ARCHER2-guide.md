@@ -6,7 +6,7 @@
 ***
 
 # Storage space
-When you log in to ARCHER2, the default directory will be `/home/n02/n02/$LOGNAME`. This space is backed up, but storage is limited. Only use this for important files or local software installs. Use `cd $HOME` to navigate to your home directory.
+When you log in to ARCHER2, the default directory will be `/home/n02/n02/$LOGNAME`. This space is backed up, but storage is limited. Only use this for important files or local software installs. You can use `cd $HOME` to navigate to your home directory.
 
 Model code that is stored elsewhere (github, ...), model input files and model output should be stored in the `/work` partition: `/work/n02/n02/$LOGNAME`. Note that this space is not backed up.
 
