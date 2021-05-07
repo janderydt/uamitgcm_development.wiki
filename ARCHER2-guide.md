@@ -23,8 +23,8 @@ Consider adding the following variables and shortcuts to your `$HOME/.bashrc` fi
 `export PYTHONUSERBASE=$WORK/.local`  
 `export PATH=$PYTHONUSERBASE/bin:$PATH`  
 
-* Consider adding the UaMITgcm python library to your path:  
-`export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/MITgcm_67g/utils/python/MITgcmutils`  
+* Adding the MITgcm python library to your path:
+e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/MITgcm_67g/utils/python/MITgcmutils`  
 
 * Some useful shortcuts to check job status, account status and disk quota:  
 `alias qtop='squeue -u $LOGNAME -a -l'`   
