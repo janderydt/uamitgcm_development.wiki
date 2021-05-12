@@ -47,5 +47,5 @@ The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You 
 
 Once you have set up your SSH keys, you can clone the UaMITgcm repository into an appropriate local folder as follows:  
 `git clone --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
-An appropriate location could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`
+An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`
 
