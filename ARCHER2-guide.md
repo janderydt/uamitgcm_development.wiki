@@ -6,7 +6,7 @@
 [Storage space](#disk-space)  
 [Useful bash commands](#useful-bash-commands)  
 [Setting up SSH keys](#ssh-keys)  
-[Cloning UaMITgcm](#cloning-uamitgcm)
+[Cloning UaMITgcm](#cloning-uamitgcm)  
 [Adding development experiments](#development-experiments)
 
 ***
