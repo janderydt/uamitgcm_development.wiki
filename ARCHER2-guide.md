@@ -1,8 +1,11 @@
 :warning:  **Answers to all your questions are most likely found on the ARCHER2 [documentation pages](https://docs.archer2.ac.uk/).**
 
+*** 
+
 #### Table of Contents  
 [Storage space](#disk-space)  
 [Useful bash commands](#useful-bash-commands)  
+[Setting up SSH keys](#ssh-keys)  
 [Cloning UaMITgcm](#cloning-uamitgcm)
 
 ***
@@ -10,7 +13,7 @@
 # Storage space
 When you log in to ARCHER2, the default directory will be `/home/n02/n02/$LOGNAME`. This space is backed up, but storage is limited. Only use this for important files or local software installs. You can use `cd $HOME` to navigate to your home directory.
 
-Model code that is stored elsewhere (github, ...), model input files and model output should be stored in the `/work` partition: `/work/n02/n02/$LOGNAME`. Note that this space is not backed up.
+Model code that is stored elsewhere (github, ...), model input files and model output are best stored in the `/work` partition: `/work/n02/n02/$LOGNAME`. Note that this space is not backed up.
 
 You might find it useful to add a symbolic link to your `/work` partition in your `/home` directory: `ln -s /work/n02/n02/$LOGNAME /home/n02/n02/$LOGNAME/work`. This allows you to access your work partition through `cd $HOME/work`.
 
@@ -35,7 +38,14 @@ e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/tools/mitgcm_
 `alias quota='lfs quota -h -u $LOGNAME $WORK'`  
 
 ***
+# SSH keys
 
+The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You will need to generate an SSH key and add it to the ssh-agent first. Follow instructions on the [GitHub website](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) if you are unsure how to do that (be careful to follow the Linux instructions). Then add the new SSH key to your GitHub account following instructions [here](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account). Note that you won't be able to install xclip as instructed in step 1, so just navigate to the `~\.ssh` folder and use `vim` (or any other favourite editing tool) to copy the content of the public key to your clipboard.
+
+*** 
 # Cloning UaMITgcm
 
+Once you have set up your SSH keys, you can clone the UaMITgcm repository into an appropriate local folder as follows:  
+`git clone --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
+An appropriate location could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`
 
