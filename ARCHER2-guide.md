@@ -33,7 +33,7 @@ e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/MITgcm_67g/ut
 e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/tools/mitgcm_python`  
 
 * Some useful shortcuts to check job status, account status and disk quota:  
-`alias qtop='squeue -u $LOGNAME -a -l'`   
+`alias qstat='squeue -u $LOGNAME -a -l'`   
 `alias accounts='sacctmgr show assoc where user=$LOGNAME format=account%20,user'`  
 `alias quota='lfs quota -h -u $LOGNAME $WORK'`  
 
