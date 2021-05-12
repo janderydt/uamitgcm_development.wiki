@@ -49,7 +49,7 @@ The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You 
 
 Once you have set up your SSH keys, you can clone the UaMITgcm repository into an appropriate local folder as follows:  
 `git clone --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
-An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`
+An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`.
 
 The UaMITgcm repository contains a number of example experiments, such as MISOMIP1. Note that these are not currently working with the ARCHER2 4 cabinet system, but will be updated once the full system is in place.
 
@@ -58,6 +58,7 @@ The UaMITgcm repository contains a number of example experiments, such as MISOMI
 # Development experiments
 
 Some other experiments you might find useful:
-`git clone git
+`git clone git@github.com:janderydt/UaMITgcm_development.git local_dir`
+An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_development`.
 
  
