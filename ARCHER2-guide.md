@@ -7,6 +7,7 @@
 [Useful bash commands](#useful-bash-commands)  
 [Setting up SSH keys](#ssh-keys)  
 [Cloning UaMITgcm](#cloning-uamitgcm)
+[Adding development experiments](#development-experiments)
 
 ***
 
@@ -43,9 +44,20 @@ e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/tools/mitgcm_
 The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You will need to generate an SSH key and add it to the ssh-agent first. Follow instructions on the [GitHub website](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) if you are unsure how to do that (be careful to follow the Linux instructions). Then add the new SSH key to your GitHub account following instructions [here](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account). Note that you won't be able to install xclip as instructed in step 1, so just navigate to the `~\.ssh` folder and use `vim` (or any other favourite editing tool) to copy the content of the public key to your clipboard.
 
 *** 
+
 # Cloning UaMITgcm
 
 Once you have set up your SSH keys, you can clone the UaMITgcm repository into an appropriate local folder as follows:  
 `git clone --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
 An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`
 
+The UaMITgcm repository contains a number of example experiments, such as MISOMIP1. Note that these are not currently working with the ARCHER2 4 cabinet system, but will be updated once the full system is in place.
+
+***
+
+# Development experiments
+
+Some other experiments you might find useful:
+`git clone git
+
+ 
