@@ -61,4 +61,20 @@ Some other experiments you might find useful:
 `git clone git@github.com:janderydt/UaMITgcm_development.git local_dir`
 An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_development`.
 
- 
+***
+
+# MATLAB runtime compiler
+
+### Installation:  
+* Download the MATLAB Runtime installation package:  
+`wget "http
+s://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`  
+* Unzip the package:  
+`unzip $HOME/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
+* Make a new installation directory:  
+`mkdir /work/n02/n02/$LOGNAM/MCR_2021a`  
+* Run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2021a` as the installation directory
+
+### Configuration:  
+
+/work/n02/n02/janryd69/MCR_2021a/v910/runtime/glnxa64:/work/n02/n02/janryd69/MCR_2021a/v910/bin/glnxa64:/work/n02/n02/janryd69/MCR_2021a/v910/sys/os/glnxa64:/work/n02/n02/janryd69/MCR_2021a/v910/extern/bin/glnxa64
