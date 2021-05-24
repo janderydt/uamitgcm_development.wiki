@@ -74,6 +74,8 @@ s://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/i
 * Make a new installation directory:  
 `mkdir /work/n02/n02/$LOGNAM/MCR_2021a`  
 * Run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2021a` as the installation directory
+* If you do not have an active X-window, installation can be done in silent mode. Use the command below:  
+`./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2021a -tmpdir /work/n02/n02/$LOGNAME/tmp`
 
 ### Configuration:  
 
