@@ -33,7 +33,7 @@
 ##        (Mac) destinationFolder=/Applications
 ##
 
-destinationFolder=/home/UNN/wchm8/Documents/MATLAB/MCR_2021a
+destinationFolder=/work/n02/n02/$LOGNAME/MCR_2021a
 
 ##
 ## SPECIFY FILE INSTALLATION KEY
