@@ -76,7 +76,7 @@ s://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/i
 * Run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2021a` as the installation directory
 * If you do not have an active X-window to interact with MATLAB dialog boxes, installation can be done in silent mode. Use the command below:  
 `./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2021a -tmpdir /work/n02/n02/$LOGNAME/tmp`  
-This is rather wasteful on disk space since it will install all the toolboxes you are licensed for, whereas Ua only requires the core MATLAB install. The Optimization and Machine Learning toolboxes might be required for optional features. To limit the silent install to those toolboxes only, download and save mcr_R2021a_installer_input.txt in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
+This is rather wasteful on disk space since it will install all the toolboxes you are licensed for, whereas Ua only requires the core MATLAB install. The Optimization and Machine Learning toolboxes might be required for optional features. To limit the silent install to those toolboxes only, download and save [mcr_R2021a_installer_input.txt](files/mcr_R2021a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
 `./install -inputFile $PWD/mcr_R2021a_installer_input.txt` from the 
 
 
