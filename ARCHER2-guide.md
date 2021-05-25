@@ -43,7 +43,25 @@ e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/tools/mitgcm_
 
 The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You will need to generate an SSH key and add it to the ssh-agent first. Follow instructions on the [GitHub website](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) if you are unsure how to do that (be careful to follow the Linux instructions). Then add the new SSH key to your GitHub account following instructions [here](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account). Note that you won't be able to install xclip as instructed in step 1, so just navigate to the `~\.ssh` folder and use `vim` (or any other favourite editing tool) to copy the content of the public key to your clipboard.
 
-*** 
+*** # MATLAB runtime compiler
+
+To run UaMITgcm on ARCHER2 you require a compiled version of the Ua MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). To following steps will guide you through the installation of MCRv2021a, which is compatible with the Ua master code up to April 2021.
+
+### Installation:  
+* Download the MATLAB Runtime installation package:  
+`wget "http
+s://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`  
+* Unzip the package to a temporary directory, e.g.:  
+`unzip $HOME/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
+* Make a new installation directory:  
+`mkdir /work/n02/n02/$LOGNAM/MCR_2021a`  
+* If you have an active X-window, run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2021a` as the installation directory
+* If you do not have an active X-window to interact with MATLAB dialog boxes, installation can be done in silent mode. There are several options. The default command is:  
+`./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2021a -tmpdir /work/n02/n02/$LOGNAME/tmp`  
+This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas Ua only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2021a_installer_input.txt](files/mcr_R2021a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
+`./install -inputFile $PWD/mcr_R2021a_installer_input.txt`
+
+***
 
 # Cloning UaMITgcm
 
@@ -63,18 +81,3 @@ An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgc
 
 ***
 
-# MATLAB runtime compiler
-
-### Installation:  
-* Download the MATLAB Runtime installation package:  
-`wget "http
-s://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`  
-* Unzip the package to a temporary directory, e.g.:  
-`unzip $HOME/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
-* Make a new installation directory:  
-`mkdir /work/n02/n02/$LOGNAM/MCR_2021a`  
-* If you have an active X-window, run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2021a` as the installation directory
-* If you do not have an active X-window to interact with MATLAB dialog boxes, installation can be done in silent mode. There are several options. The default command is:  
-`./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2021a -tmpdir /work/n02/n02/$LOGNAME/tmp`  
-This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas Ua only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2021a_installer_input.txt](files/mcr_R2021a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
-`./install -inputFile $PWD/mcr_R2021a_installer_input.txt`
