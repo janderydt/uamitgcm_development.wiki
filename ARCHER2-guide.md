@@ -23,7 +23,7 @@ You might find it useful to add a symbolic link to your `/work` partition in you
 # Useful bash commands
 Consider adding the following variables and shortcuts to your `$HOME/.bashrc` file
 * A variable to access the top directory of the work partition:  
-`export WORK=/home/n02/n02/$LOGNAME/work`
+`export WORK=/work/n02/n02/$LOGNAME`
 
 * Deal with general python stuff:  
 `export PYTHONUSERBASE=$WORK/.local`  
