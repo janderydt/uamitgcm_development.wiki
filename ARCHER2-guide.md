@@ -78,7 +78,3 @@ s://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/i
 `./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2021a -tmpdir /work/n02/n02/$LOGNAME/tmp`  
 This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas Ua only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2021a_installer_input.txt](files/mcr_R2021a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
 `./install -inputFile $PWD/mcr_R2021a_installer_input.txt`
-
-### Configuration:  
-
-/work/n02/n02/janryd69/MCR_2021a/v910/runtime/glnxa64:/work/n02/n02/janryd69/MCR_2021a/v910/bin/glnxa64:/work/n02/n02/janryd69/MCR_2021a/v910/sys/os/glnxa64:/work/n02/n02/janryd69/MCR_2021a/v910/extern/bin/glnxa64
