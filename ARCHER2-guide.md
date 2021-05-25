@@ -72,7 +72,7 @@ Once you have set up your [SSH keys](#ssh-keys), you can clone the UaMITgcm repo
 `git clone --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
 An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`.
 
-The UaMITgcm repository contains a number of example experiments, such as MISOMIP1. Note that these are not currently working with the ARCHER2 4 cabinet system, but will be updated once the full system is in place.
+The UaMITgcm repository contains a number of example experiments, such as MISOMIP1. Note that these are not currently working with the ARCHER2 4 cabinet system, but will be updated asap.
 
 ***
 
