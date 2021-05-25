@@ -68,7 +68,7 @@ This is rather wasteful on disk space because it will install all the toolboxes 
 
 # Cloning UaMITgcm
 
-Once you have set up your SSH keys, you can clone the UaMITgcm repository into an appropriate local folder as follows:  
+Once you have set up your [SSH keys](#ssh-keys), you can clone the UaMITgcm repository into an appropriate local folder as follows:  
 `git clone --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
 An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`.
 
