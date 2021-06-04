@@ -7,6 +7,7 @@
 [Useful bash commands](#useful-bash-commands)  
 [Setting up SSH keys](#ssh-keys)  
 [MATLAB Compiler Runtime](#MATLAB-compiler-runtime)  
+[Extra Python packages](#Python-packages)
 [Cloning UaMITgcm](#cloning-uamitgcm)  
 [Enabling access to development experiments](#development-experiments)
 
@@ -66,6 +67,12 @@ This is rather wasteful on disk space because it will install all the toolboxes 
 
 ***
 
+# Python packages
+
+Certain UaMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using `pip install --user xmitgcm` and `pip install --user MITgcmutils`. Make sure to specify the correct installation paths, as explained [here](https://docs.archer2.ac.uk/user-guide/python/). If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will need the python packages xarray and netCDF4. You can do a local install with `pip install --user xarray` and `pip install --user netcdf4`. 
+
+***
+
 # Cloning UaMITgcm
 
 Once you have set up your [SSH keys](#ssh-keys), you can clone the UaMITgcm repository into an appropriate local folder as follows:  
@@ -73,12 +80,6 @@ Once you have set up your [SSH keys](#ssh-keys), you can clone the UaMITgcm repo
 An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`.
 
 The UaMITgcm repository contains a number of example experiments, such as MISOMIP1. Note that these are not currently working with the ARCHER2 4 cabinet system, but will be updated asap.
-
-***
-
-# Installing Python packages
-
-Certain UaMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using `pip install --user xmitgcm` and `pip install --user MITgcmutils`. Make sure to specify the correct installation paths, as explained [here](https://docs.archer2.ac.uk/user-guide/python/). If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will need the python packages xarray and netCDF4. You can do a local install with `pip install --user xarray` and `pip install --user netcdf4`. 
 
 ***
 
