@@ -76,6 +76,12 @@ The UaMITgcm repository contains a number of example experiments, such as MISOMI
 
 ***
 
+# Installing Python packages
+
+Certain UaMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using `pip install --user xmitgcm` and `pip install --user MITgcmutils`. Make sure to specify the correct installation paths, as explained [here](https://docs.archer2.ac.uk/user-guide/python/). If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will need the python packages xarray and netCDF4. You can do a local install with `pip install --user xarray` and `pip install --user netcdf4`. 
+
+***
+
 # Development experiments
 
 Some other experiments you might find useful:
