@@ -31,8 +31,7 @@ Consider adding the following variables and shortcuts to your `$HOME/.bashrc` fi
 `export PYTHONUSERBASE=$WORK/.local`  
 `export PATH=$PYTHONUSERBASE/bin:$PATH`  
 
-* Adding the MITgcm and UaMITgcm python libraries to your path:  
-e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/MITgcm_67g/utils/python/MITgcmutils`    
+* Adding the UaMITgcm python libraries to your path:      
 e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/tools/mitgcm_python`  
 
 * Some useful shortcuts to check job status, account status and disk quota:  
