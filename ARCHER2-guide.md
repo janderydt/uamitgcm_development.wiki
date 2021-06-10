@@ -75,10 +75,8 @@ Certain UaMITgcm features require python packages that do not come with the defa
 # Cloning UaMITgcm
 
 Once you have set up your [SSH keys](#ssh-keys), you can clone the UaMITgcm repository into an appropriate local folder as follows:  
-`git clone --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
-An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`.
-
-The UaMITgcm repository contains a number of example experiments, such as MISOMIP1. Note that these are not currently working with the ARCHER2 4 cabinet system, but will be updated asap.
+`git clone --recursive -b archer2 git@github.com:knaughten/UaMITgcm.git local_dir`
+An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`. Note that this command clones the archer2 branch, which currently has limited example experiments available. The master branch, although incompatible with ARCHER2 at the moment, contains other example setups, such as MISOMIP1.
 
 ***
 
