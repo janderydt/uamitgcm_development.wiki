@@ -52,8 +52,7 @@ To run UaMITgcm on ARCHER2 you require a compiled version of the Ua MATLAB code 
 
 ### Installation:  
 * Download the MATLAB Runtime installation package:  
-`wget "http
-s://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`  
+`wget "https://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`  
 * Unzip the package to a temporary directory, e.g.:  
 `unzip $HOME/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
 * Make a new installation directory:  
