@@ -8,7 +8,7 @@
 [Setting up SSH keys](#ssh-keys)  
 [MATLAB Compiler Runtime](#MATLAB-compiler-runtime)  
 [Extra Python packages](#Python-packages)  
-[Cloning UaMITgcm](#cloning-uamitgcm)  
+[Cloning &Uacute;aMITgcm](#cloning-uamitgcm)  
 [Enabling access to development experiments](#development-experiments)
 
 ***
@@ -48,7 +48,7 @@ The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You 
 
 # MATLAB Compiler Runtime
 
-To run &Uacute;aMITgcm you require a compiled version of the {\'U}a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR) on ARCHER2. The following steps will guide you through the installation of MCRv2021a, which is compatible with the Ua master code up to April 2021.
+To run &Uacute;aMITgcm you require a compiled version of the &Uacute;a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR) on ARCHER2. The following steps will guide you through the installation of MCRv2021a, which is compatible with the Ua master code up to April 2021.
 
 ### Installation:  
 * Download the MATLAB Runtime installation package:  
@@ -67,13 +67,13 @@ This is rather wasteful on disk space because it will install all the toolboxes 
 
 # Python packages
 
-Certain UaMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using `pip install --user xmitgcm` and `pip install --user MITgcmutils`. Make sure to specify the correct installation paths, as explained [here](https://docs.archer2.ac.uk/user-guide/python/). If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will need the python packages xarray and netCDF4. You can do a local install with `pip install --user xarray` and `pip install --user netcdf4`. 
+Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using `pip install --user xmitgcm` and `pip install --user MITgcmutils`. Make sure to specify the correct installation paths, as explained [here](https://docs.archer2.ac.uk/user-guide/python/). If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will need the python packages xarray and netCDF4. You can do a local install with `pip install --user xarray` and `pip install --user netcdf4`. 
 
 ***
 
-# Cloning UaMITgcm
+# Cloning &Uacute;aMITgcm
 
-Once you have set up your [SSH keys](#ssh-keys), you can clone the UaMITgcm repository into an appropriate local folder as follows:  
+Once you have set up your [SSH keys](#ssh-keys), you can clone the &Uacute;aMITgcm repository into an appropriate local folder as follows:  
 `git clone -b archer2 --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
 An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_source`. Note that this command clones the archer2 branch, which currently has limited example experiments available. The master branch, although incompatible with ARCHER2 at the moment, contains other example setups, such as MISOMIP1.
 
