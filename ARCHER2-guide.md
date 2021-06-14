@@ -42,13 +42,13 @@ e.g. `export PYTHONPATH=$PYTHONPATH:$WORK/UaMITgcm/UaMITgcm_source/tools/mitgcm_
 ***
 # SSH keys
 
-The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You will need to generate an SSH key on ARCHER2 and add it to the ssh-agent first. Follow instructions on the [GitHub website](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) if you are unsure how to do that (be careful to follow the Linux instructions). Then add the newly generated SSH public key to your GitHub account following instructions [here](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account). Note that you won't be able to install xclip as instructed in step 1, so just navigate to the `~\.ssh` folder and use `vim` (or any other favourite editing tool) to copy the content of the public key to your clipboard and across to GitHUB.
+The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You will need to generate an SSH key on ARCHER2 and add it to the ssh-agent first. Follow instructions on the [GitHub website](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) if you are unsure how to do that (be careful to follow the Linux instructions). Then add the newly generated SSH public key to your GitHub account following instructions [here](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account). Note that you won't be able to install xclip as instructed in step 1, so just navigate to the `~\.ssh` folder and use `vim` (or any other favourite editing tool) to copy the content of the public key to your clipboard and across to GitHub.
 
 *** 
 
 # MATLAB Compiler Runtime
 
-To run UaMITgcm on ARCHER2 you require a compiled version of the Ua MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). To following steps will guide you through the installation of MCRv2021a, which is compatible with the Ua master code up to April 2021.
+To run UaMITgcm you require a compiled version of the {\'U}a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR) on ARCHER2. The following steps will guide you through the installation of MCRv2021a, which is compatible with the Ua master code up to April 2021.
 
 ### Installation:  
 * Download the MATLAB Runtime installation package:  
