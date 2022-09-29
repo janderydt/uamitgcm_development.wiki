@@ -96,7 +96,7 @@ and load the programming and NetCDF modules
 `module load cray-hdf5-parallel`   
 `module load cray-netcdf-hdf5parallel`
 
-You can either do this automatically at login (via `.bashrc`), which could be dangerous as it will always assume the same version of MITgcm, or prior to building and/or starting a slurm job to run the model.
+You can either do this automatically at login (via `.bashrc`), which could be dangerous as it will assume you are always using the same version of MITgcm (`MITgcm_67s` in the example above). Alternatively, execute the above commands prior to building and/or starting a slurm job to run the model.
 
 ***
 
