@@ -84,16 +84,16 @@ An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgc
 
 Specific information on how to compile and run MITgcm on ARCHER2 can be found [here](https://docs.archer2.ac.uk/research-software/mitgcm/). In particular, note that you are advised to set the environmental variables
 
-`export MITGCM_ROOTDIR=$WORK/UaMITgcm/MITgcm_67s`
-`export PATH=$MITGCM_ROOTDIR/tools:$PATH`
-`export MITGCM_GENM_FLAGS= #  is replaced by create_case (may be empty)`
-`export MITGCM_FFLAGS='' # '' is replaced by create_case (may be empty)`
+`export MITGCM_ROOTDIR=$WORK/UaMITgcm/MITgcm_67s`   
+`export PATH=$MITGCM_ROOTDIR/tools:$PATH`   
+`export MITGCM_GENM_FLAGS= #  is replaced by create_case (may be empty)`   
+`export MITGCM_FFLAGS='' # '' is replaced by create_case (may be empty)`   
 `export MITGCM_OPT=$WORK/UaMITgcm/example/dev_linux_amd64_gfortran_archer2`
  
 and load the programming and NetCDF modules
 
-`module load PrgEnv-gnu`
-`module load cray-hdf5-parallel`
+`module load PrgEnv-gnu`   
+`module load cray-hdf5-parallel`   
 `module load cray-netcdf-hdf5parallel`
 
 You can either do this automatically at login (via `.bashrc`), which could be dangerous as it will always assume the same version of MITgcm, or prior to building and/or starting a slurm job to run the model.
