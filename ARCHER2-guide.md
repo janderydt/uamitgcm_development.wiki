@@ -8,7 +8,8 @@
 [Setting up SSH keys](#ssh-keys)  
 [MATLAB Compiler Runtime](#MATLAB-compiler-runtime)  
 [Extra Python packages](#Python-packages)  
-[Cloning &Uacute;aMITgcm](#cloning-uamitgcm)  
+[Cloning &Uacute;aMITgcm](#cloning-uamitgcm)
+[Variables and modules for MITgcm](#Variables-and-modules-for-MITgcm)
 [Enabling access to development experiments](#development-experiments)
 
 ***
@@ -79,7 +80,7 @@ An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgc
 
 ***
 
-# ARCHER2 libraries for MITgcm
+# Variables and modules for MITgcm
 
 Specific information on how to compile and run MITgcm on ARHCER2 can be found [here](https://docs.archer2.ac.uk/research-software/mitgcm/). In particular, note that you are advised to set the environmental variables
 
