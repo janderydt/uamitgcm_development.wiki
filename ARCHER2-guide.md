@@ -7,9 +7,9 @@
 [Useful bash commands](#useful-bash-commands)  
 [Setting up SSH keys](#ssh-keys)  
 [MATLAB Compiler Runtime](#MATLAB-compiler-runtime)  
-[Extra Python packages](#Python-packages)  
-[Cloning &Uacute;aMITgcm](#cloning-uamitgcm)
-[Variables and modules for MITgcm](#Variables-and-modules-for-MITgcm)
+[Extra Python packages](#Python-packages)   
+[Cloning &Uacute;aMITgcm](#cloning-uamitgcm)   
+[Variables and modules for MITgcm](#Variables-and-modules-for-MITgcm)   
 [Enabling access to development experiments](#development-experiments)
 
 ***
