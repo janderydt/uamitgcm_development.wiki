@@ -82,7 +82,7 @@ An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgc
 
 # Variables and modules for MITgcm
 
-Specific information on how to compile and run MITgcm on ARHCER2 can be found [here](https://docs.archer2.ac.uk/research-software/mitgcm/). In particular, note that you are advised to set the environmental variables
+Specific information on how to compile and run MITgcm on ARCHER2 can be found [here](https://docs.archer2.ac.uk/research-software/mitgcm/). In particular, note that you are advised to set the environmental variables
 
 `export MITGCM_ROOTDIR=$WORK/UaMITgcm/MITgcm_67s`
 `export PATH=$MITGCM_ROOTDIR/tools:$PATH`
