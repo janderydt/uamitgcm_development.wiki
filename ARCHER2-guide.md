@@ -93,7 +93,7 @@ and load the programming and NetCDF modules
 `module load cray-hdf5-parallel`   
 `module load cray-netcdf-hdf5parallel`
 
-You can either do this automatically at login (via `.bashrc`), which is not advised as it will assume you are always using the same version of MITgcm (`MITgcm_67s` in the example above). Alternatively, execute the above commands in a separate script, prior to building and/or starting a slurm job to run the model. An example of how to do this can be found in the MISOMIP1 example in the archer2 branch.
+You can either do this automatically at login (via `.bashrc`), which is not advised as it will assume you are always using the same version of MITgcm (`MITgcm_67s` in the example above). Alternatively, execute the above commands in a separate script, prior to building and/or starting a slurm job to run the model. An example can be found in the `example/MISOMIP1/run_mitgcm/scripts` folder in the archer2 branch.
 
 ***
 
