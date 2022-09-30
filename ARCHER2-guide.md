@@ -54,7 +54,7 @@ To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;
 ### Installation:  
 * Download the MATLAB Runtime installation package:  
 `wget "https://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`   
-(`wget "https://ssd.mathworks.com/supportfiles/downloads/R2022b/Release/0/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2022b_glnxa64.zip" $HOME/`)
+(`wget "https://ssd.mathworks.com/supportfiles/downloads/R2022b/Release/0/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2022b_glnxa64.zip" $HOME/`)   
 `unzip $HOME/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
 * Make a new installation directory:  
 `mkdir /work/n02/n02/$LOGNAM/MCR_2021a`  
