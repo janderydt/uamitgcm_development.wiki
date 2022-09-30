@@ -52,7 +52,7 @@ The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You 
 To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). The following steps will guide you through the installation of MCRv2021a on ARCHER2, which is compatible with the &Uacute;a master code up to April 2021.
 
 ### Installation:  
-* Download the MATLAB Runtime installation package:  
+* Download and unzip the MATLAB Runtime installation package:  
 `wget "https://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`     
 `unzip $HOME/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
 * Make a new installation directory:  
