@@ -73,7 +73,7 @@ Certain &Uacute;aMITgcm features require python packages that do not come with t
 
 Once you have set up your [SSH keys](#ssh-keys), you can clone the &Uacute;aMITgcm repository into an appropriate local folder as follows:  
 `git clone -b archer2 --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
-An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_archer2`. Note that this command clones the archer2 branch, which currently has limited example experiments available. The master branch, although incompatible with ARCHER2 at the moment, contains other example setups, such as MISOMIP1. Note that the recursive clone will automatically add a range of &Uacute;a and MITgcm releases as submodules to your git directory. Example experiments will require different releases, as shown in [this Table]().
+An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_archer2`. Note that this command clones the archer2 branch, which currently has limited example experiments available. The master branch, although incompatible with ARCHER2 at the moment, contains other example setups. Note that the recursive clone will automatically add a range of &Uacute;a and MITgcm releases as submodules to your git directory. Example experiments will require different releases, as shown in [this Table]().
 
 ***
 
@@ -93,7 +93,7 @@ and load the programming and NetCDF modules
 `module load cray-hdf5-parallel`   
 `module load cray-netcdf-hdf5parallel`
 
-You can either do this automatically at login (via `.bashrc`), which could be dangerous as it will assume you are always using the same version of MITgcm (`MITgcm_67s` in the example above). Alternatively, execute the above commands prior to building and/or starting a slurm job to run the model.
+You can either do this automatically at login (via `.bashrc`), which is not advised as it will assume you are always using the same version of MITgcm (`MITgcm_67s` in the example above). Alternatively, execute the above commands in a separate script, prior to building and/or starting a slurm job to run the model. An example of how to do this can be found in the MISOMIP1 example in the archer2 branch.
 
 ***
 
