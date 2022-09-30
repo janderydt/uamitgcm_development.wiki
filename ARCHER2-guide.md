@@ -56,7 +56,7 @@ To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;
 `wget "https://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`     
 `unzip $HOME/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
 * Make a new installation directory:  
-`mkdir /work/n02/n02/$LOGNAM/MCR_2021a`  
+`mkdir /work/n02/n02/$LOGNAME/MCR_2021a`  
 * If you have an active X-window, run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2021a` as the installation directory
 * If you do not have an active X-window to interact with MATLAB dialog boxes, installation can be done in silent mode. There are several options. The default command is:  
 `./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2021a -tmpdir /work/n02/n02/$LOGNAME/tmp`  
