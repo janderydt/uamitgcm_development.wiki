@@ -25,14 +25,13 @@ Go to Run-Machine.
 ### 4. Setup Ua:
 Go to Compile-Machine.   
 `./compile_ua.sh`   
-`scp Ua <Run-Machine>:<path_to_UaMITgcm>/cases/MISOMIP_001/ua_run/`   
-Go back to Run-Machine.
-cp MISOMIP_999-RestartFile.mat ua_run/
+`scp Ua <Run-Machine>:<path_to_UaMITgcm>/cases/MISOMIP_001/ua_run/`      
+Go back to Run-Machine.   
+`cp MISOMIP_001-RestartFile.mat ua_run/`   
 (note this will get overwritten during simulations.)
 
-Run the model:
-qsub -A <budget code> run_coupler.sh
-* 
+### 5. Run the model:
+`sbatch run_coupler.sh`
 
-* 
+ 
 
