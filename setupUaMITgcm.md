@@ -27,7 +27,7 @@ Go to Compile-Machine.
 `./compile_ua.sh`   
 `scp Ua <Run-Machine>:<path_to_UaMITgcm>/cases/MISOMIP_001/ua_run/`      
 Go back to Run-Machine.   
-`cp MISOMIP_001-RestartFile.mat ua_run/`   
+`cp MISOMIP_999-RestartFile.mat ua_run/MISOMIP_001-RestartFile.mat`   
 (note this will get overwritten during simulations.)
 
 ### 5. Run the model:
