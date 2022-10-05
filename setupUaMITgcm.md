@@ -10,7 +10,7 @@ Set some variables specific to your filesystem (all within the `MISOMIP_001` dir
 compile_ua.sh: MATLAB_PATH, REPO_DIR, UA_BUILD, UA_SOURCE
 #### For Run-Machine:
 mitgcm_run/scripts/compile.sh: MIT_SOURCE   
-run_coupler.sh: REPO_DIR   
+run_coupler.sh: REPO_DIR, MIT_SOURCE   
 run_ua.sh: MCR   
 config_options.py: expt_name, work_dir, budget_code
 
