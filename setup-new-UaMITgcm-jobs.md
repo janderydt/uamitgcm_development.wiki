@@ -31,7 +31,7 @@ Go back to Run-Machine.
 (note this will get overwritten during simulations.)
 
 ### 5. Run the model:
-`sbatch run_coupler.sh`
+`sbatch --export=ALL -A n02-TiPACCs ./run_coupler.sh`
 
  
 
