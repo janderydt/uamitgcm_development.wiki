@@ -7,7 +7,7 @@ Make a copy of the example setup on your Compile-machine and Run-machine, and re
 ### 2. Specify variables
 Set some variables specific to your filesystem (all within the `MISOMIP_001` directory):
 #### For Compile-Machine:
-compile_ua.sh: MATLAB_PATH, REPO_DIR, UA_BUILD
+compile_ua.sh: MATLAB_PATH, REPO_DIR, UA_BUILD, UA_SOURCE
 #### For Run-Machine:
 mitgcm_run/scripts/compile.sh: MIT_SOURCE   
 run_coupler.sh: REPO_DIR   
