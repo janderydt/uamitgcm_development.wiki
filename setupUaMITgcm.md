@@ -13,7 +13,7 @@ run_coupler.sh: REPO_DIR
 run_ua.sh: MCR
 config_options.py: expt_name, work_dir, budget_code
 
-Setup MITgcm:
+### 3. Setup MITgcm:
 Go to Run-Machine.
 python setup_mit_misomip.py
 cd mitgcm_run/scripts
@@ -21,7 +21,7 @@ cd mitgcm_run/scripts
 ./prepare_run.sh
 cd ../../
 
-Setup Ua:
+### 4. Setup Ua:
 Go to Compile-Machine.
 ./compile_ua.sh
 scp Ua <Run-Machine>:<path_to_UaMITgcm>/example/MISOMIP_999/ua_run/
