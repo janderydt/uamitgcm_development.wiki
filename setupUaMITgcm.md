@@ -15,11 +15,11 @@ config_options.py: expt_name, work_dir, budget_code
 
 ### 3. Setup MITgcm:
 Go to Run-Machine.   
-python setup_mit_misomip.py
-cd mitgcm_run/scripts   
-./compile.sh   
-./prepare_run.sh   
-cd ../../
+`python setup_mit_misomip.py`
+`cd mitgcm_run/scripts`   
+`./compile.sh`   
+`./prepare_run.sh`   
+`cd ../../`
 
 ### 4. Setup Ua:
 Go to Compile-Machine.
