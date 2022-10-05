@@ -6,4 +6,4 @@ Welcome to the UaMITgcm_development wiki. Use links below to find out more about
 
 * **Getting started with [[ARCHER2|ARCHER2 guide]]**
 
-* **Setting up [[new &Uacute;aMITgcm jobs|setupUaMITgcm]]**
+* **Setting up [[new &Uacute;aMITgcm jobs|setup new UaMITgcm jobs]]**
