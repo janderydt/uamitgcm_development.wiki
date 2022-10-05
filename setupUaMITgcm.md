@@ -1,7 +1,8 @@
 This is a quick guide to setting up new &Uacute;aMITgcm jobs. We will assume you have an example setup available (below we will use `MISOMIP_999`). Various examples can be found in the [GitHub repository](https://github.com/knaughten/UaMITgcm/tree/archer2/example).
 
 ### 1. Local copies
-Make a copy of the example setup on your Compile-machine and Run-machine, and rename appropriately, e.g. `MISOMIP_001`.
+Make a copy of the example setup on your Compile-machine and Run-machine, and rename appropriately, e.g.   
+`cp -r <Run-Machine>:<path_to_UaMITgcm>:<UaMITgcm_repository>/example/MISOMIP_999 <Run-Machine>:<path_to_UaMITgcm>/cases/MISOMIP_001`.
 
 ### 2. Specify variables
 Set some variables specific to your filesystem (all within the `MISOMIP_001` directory):
@@ -22,9 +23,9 @@ Go to Run-Machine.
 `cd ../../`
 
 ### 4. Setup Ua:
-Go to Compile-Machine.
-./compile_ua.sh
-scp Ua <Run-Machine>:<path_to_UaMITgcm>/example/MISOMIP_999/ua_run/
+Go to Compile-Machine.   
+`./compile_ua.sh`   
+`scp Ua <Run-Machine>:<path_to_UaMITgcm>/cases/MISOMIP_001/ua_run/`   
 Go back to Run-Machine.
 cp MISOMIP_999-RestartFile.mat ua_run/
 (note this will get overwritten during simulations.)
