@@ -5,3 +5,5 @@ Welcome to the UaMITgcm_development wiki. Use links below to find out more about
 > * [[PTDC_ARCHER2_999|https://github.com/janderydt/UaMITgcm_development/tree/main/PTDC_ARCHER2_999]]
 
 * **Getting started with [[ARCHER2|ARCHER2 guide]]**
+
+* **Setting up new UaMITgcm jobs
