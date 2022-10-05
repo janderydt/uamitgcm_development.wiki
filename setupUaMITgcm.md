@@ -1,6 +1,6 @@
 This is a quick guide to setting up new &Uacute;aMITgcm jobs. We will assume you have an example setup available (below we will use `MISOMIP_999`). Various examples can be found in the [GitHub repository](https://github.com/knaughten/UaMITgcm/tree/archer2/example).
 
-# Set some variables specific to your filesystem (all within this example/MISOMIP_999 directory):
+### Set some variables specific to your filesystem (all within this example/MISOMIP_999 directory):
 For Compile-Machine:
 compile_ua.sh: MATLAB_PATH, REPO_DIR, UA_BUILD
 For Run-Machine:
