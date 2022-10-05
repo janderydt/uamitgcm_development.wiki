@@ -1,12 +1,13 @@
 This is a quick guide to setting up new &Uacute;aMITgcm jobs. We will assume you have an example setup available (below we will use `MISOMIP_999`). Various examples can be found in the [GitHub repository](https://github.com/knaughten/UaMITgcm/tree/archer2/example).
 
-* Make a copy of the example setup on your Compile-machine and Run-machine, and rename appropriately, e.g. `MISOMIP_001`.
+### Local copy
+Make a copy of the example setup on your Compile-machine and Run-machine, and rename appropriately, e.g. `MISOMIP_001`.
 
 ### Specify variables
 Set some variables specific to your filesystem (all within this example/MISOMIP_999 directory):
 #### For Compile-Machine:
 compile_ua.sh: MATLAB_PATH, REPO_DIR, UA_BUILD
-For Run-Machine:
+#### For Run-Machine:
 mitgcm_run/scripts/compile.sh: MIT_SOURCE
 run_coupler.sh: REPO_DIR
 run_ua.sh: MCR
