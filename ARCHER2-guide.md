@@ -78,6 +78,8 @@ An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgc
 Once you cloned the &Uacute;aMITgcm repository, you will need to update the `mitgcm_python` and (when applicable) `xmitgcm` submodules, which are linked in the tools folder. From your local &Uacute;aMITgcm directory (e.g. `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_archer2`), run   
 `git submodule update --remote tools/mitgcm_python`
 
+If you accidentally update all submodules (MITgcm,...) to the latest version, then just cd into each submodule that's tied to a particular commit, get the specific commit hash from the GitHub links, and then run `git checkout abcdefgh` where abcdefgh is the commit hash.
+
 ***
 
 # Variables and modules for MITgcm
