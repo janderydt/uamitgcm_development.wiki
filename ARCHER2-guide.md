@@ -73,7 +73,10 @@ Certain &Uacute;aMITgcm features require python packages that do not come with t
 
 Once you have set up your [SSH keys](#ssh-keys), you can clone the &Uacute;aMITgcm repository into an appropriate local folder as follows:  
 `git clone -b archer2 --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
-An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_archer2`. Note that this command clones the archer2 branch, which currently has limited example experiments available. The master branch, although incompatible with ARCHER2 at the moment, contains other example setups. Note that the recursive clone will automatically add a range of &Uacute;a and MITgcm releases as submodules to your git directory. Example experiments will require different releases, as shown in [this Table]().
+An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_archer2`. Note that this command clones the archer2 branch, which currently has limited example experiments available. The master branch, although incompatible with ARCHER2 at the moment, contains other example setups. Note that the recursive clone will automatically add a range of &Uacute;a and MITgcm releases as submodules to your git directory. Example experiments will require different releases, as shown in [this Table]().   
+
+Once you cloned the &Uacute;aMITgcm repository, you will need to update the `mitgcm_python` and (when applicable) `xmitgcm` submodules, which are linked in the tools folder. From your local &Uacute;aMITgcm directory (e.g. `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_archer2`), run   
+`git submodule update --remote tools/mitgcm_python`
 
 ***
 
