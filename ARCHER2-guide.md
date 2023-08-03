@@ -6,7 +6,7 @@
 [Storage space](#disk-space)  
 [Useful bash commands](#useful-bash-commands)  
 [Setting up SSH keys](#ssh-keys)  
-[MATLAB Compiler Runtime](#MATLAB-compiler-runtime)  
+[MATLAB Compiler Runtime](#matlab-compiler-runtime)  
 [Extra Python packages](#extra-python-packages)   
 [Cloning &Uacute;aMITgcm](#cloning-&Uacute;aMITgcm)   
 [Variables and modules for MITgcm](#Variables-and-modules-for-MITgcm)   
