@@ -31,7 +31,7 @@ Go back to Run-Machine.
 (note this will get overwritten during simulations.)
 
 ### 5. Run the model:
-`sbatch --export=ALL -A n02-xxxxx ./run_coupler.sh`
+`sbatch --export=ALL -A n02-xxxxxx ./run_coupler.sh`
 where xxxxxx is your unique budget code. Check your account on the SAFE portal to find out what budgets you have access to.
 
  
