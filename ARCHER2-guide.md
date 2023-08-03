@@ -65,7 +65,7 @@ This is rather wasteful on disk space because it will install all the toolboxes 
 
 # Extra Python packages
 
-Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using the instructions provided [here](https://docs.archer2.ac.uk/user-guide/python/). In particular, you will need to set up your virtual python environment, and install the packages using `python -m pip install xmitgcm` and `python -m pip install MITgcmutils`. If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will also need the Python packages xarray and netCDF4. You can do a local install with `python -m pip install xarray` and `python -m pip install netcdf4`. It might also be good to source the virtual python environment at login, by adding a line to your .bashrc file: `source /work/t01/t01/auser/myvenv/bin/activate'
+Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using the instructions provided [here](https://docs.archer2.ac.uk/user-guide/python/). In particular, you will need to set up your virtual python environment, and install the packages using `python -m pip install xmitgcm` and `python -m pip install MITgcmutils`. If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will also need the Python packages xarray and netCDF4. You can do a local install with `python -m pip install xarray` and `python -m pip install netcdf4`. It might also be good to source the virtual python environment at login, by adding a line to your .bashrc file: `source /work/t01/t01/auser/myvenv/bin/activate`.
 
 ***
 
