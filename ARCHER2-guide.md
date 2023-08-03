@@ -9,7 +9,7 @@
 [MATLAB Compiler Runtime](#matlab-compiler-runtime)  
 [Extra Python packages](#extra-python-packages)   
 [Cloning &Uacute;aMITgcm](#cloning-&uacute;amitgcm)   
-[Variables and modules for MITgcm](#Variables-and-modules-for-MITgcm)   
+[Variables and modules for MITgcm](#variables-and-modules-for-mitgcm)   
 [Enabling access to development experiments](#development-experiments)
 
 ***
