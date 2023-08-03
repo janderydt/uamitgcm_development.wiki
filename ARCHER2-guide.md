@@ -5,7 +5,7 @@
 #### Table of Contents  
 [Storage space](#disk-space)  
 [Useful bash commands](#useful-bash-commands)  
-[Setting up SSH keys](#setting-up-ssh-keys)  
+[Setting up SSH keys](#ssh-keys)  
 [MATLAB Compiler Runtime](#MATLAB-compiler-runtime)  
 [Extra Python packages](#extra-python-packages)   
 [Cloning &Uacute;aMITgcm](#cloning-&Uacute;aMITgcm)   
