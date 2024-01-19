@@ -9,7 +9,7 @@
 [Setting up SSH keys](#ssh-keys)  
 [MATLAB Compiler Runtime](#matlab-compiler-runtime)     
 [Cloning &Uacute;aMITgcm](#cloning-&uacute;amitgcm)   
-[Variables and modules for MITgcm](#variables-and-modules-for-mitgcm)   
+<!--- [Variables and modules for MITgcm](#variables-and-modules-for-mitgcm) --->
 [Enabling access to development experiments](#development-experiments)
 
 ***
@@ -106,7 +106,6 @@ and load the programming and NetCDF modules
 
 It is best to execute the above commands in a separate script prior to building and/or starting a slurm job to run the model. An example can be found in the `example/MISOMIP_999/run_mitgcm/scripts` folder in the archer2 branch.--->
 
-***
 
 # Development experiments
 
