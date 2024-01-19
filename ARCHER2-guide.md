@@ -25,7 +25,7 @@ You might find it useful to add a symbolic link to your `/work` partition in you
 
 # Extra Python packages
 
-Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using the instructions provided [here](https://docs.archer2.ac.uk/user-guide/python/). In particular, you will need to set up your virtual python environment, and install the packages using `python -m pip install xmitgcm` and `python -m pip install MITgcmutils`. If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will also need the Python packages xarray and netCDF4. You can do a local install with `python -m pip install xarray` and `python -m pip install netcdf4`. It might also be good to source the virtual python environment at login, by adding a line to your .bashrc file, as detailed [here](#useful-bash-commands).
+Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using the instructions provided [here](https://docs.archer2.ac.uk/user-guide/python/). In particular, you will need to set up your virtual python environment, and install the packages using `python -m pip install xmitgcm` and `python -m pip install MITgcmutils`. If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will also need the Python packages xarray and netCDF4. You can do a local install with `python -m pip install xarray` and `python -m pip install netcdf4`. It might also be good to source the virtual python environment at login, by adding a line to your `.bashrc` file, as detailed [here](#useful-bash-commands).
 
 ***
 
@@ -34,15 +34,16 @@ Consider adding the following variables and shortcuts to your `$HOME/.bashrc` fi
 * A variable to access the top directory of the work partition:  
 `export WORK=/work/n02/n02/$LOGNAME`
 
-* Load the python modules at login by adding the following line to your `$HOME/.bashrc` file: 
+* A line to load the python modules and personal environment. 
 `module load cray-python` 
-Alternatively, you can load the modules whenever you run &Uacute;aMITgcm. 
+`source /work/n02/n02/$LOGNAME/path_to_your_environment/bin/activate`
+Alternatively, you can load the modules and source the environment each time you run &Uacute;aMITgcm. 
 
 Then add the following lines to deal with general python stuff:  
-: `source /work/t01/t01/auser/myvenv/bin/activate`.`export PYTHONUSERBASE=$WORK/.local`  
+`export PYTHONUSERBASE=$WORK/.local`  
 `export PATH=$PYTHONUSERBASE/bin:$PATH`  
-`export PYTHONPATH=$PYTHONUSERBASE/lib/python3.8/site-packages:$PYTHONPATH`
-Note that 
+`export PYTHONPATH=$PYTHONUSERBASE/lib/python3.9/site-packages:$PYTHONPATH`
+Note that you will need to adjust the last line depending on your version of python. Version 3.9 works fine.
 
 * Some useful shortcuts to check job status, account status and disk quota:  
 `alias qtop='squeue -u $LOGNAME -o "%.10j %.8i %.9P %.5D %.10T %.8M %.11l"'`   
