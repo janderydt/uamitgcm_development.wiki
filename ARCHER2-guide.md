@@ -3,9 +3,9 @@
 *** 
 
 #### Table of Contents  
-[Storage space](#disk-space) 
-[Extra Python packages](#extra-python-packages) 
-[Useful bash commands](#useful-bash-commands) 
+[Storage space](#disk-space)  
+[Extra Python packages](#extra-python-packages)  
+[Useful bash commands](#useful-bash-commands)  
 [Setting up SSH keys](#ssh-keys)  
 [MATLAB Compiler Runtime](#matlab-compiler-runtime)     
 [Cloning &Uacute;aMITgcm](#cloning-&uacute;amitgcm)   
