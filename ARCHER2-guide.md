@@ -3,11 +3,11 @@
 *** 
 
 #### Table of Contents  
-[Storage space](#disk-space)  
-[Useful bash commands](#useful-bash-commands)  
+[Storage space](#disk-space) 
+[Extra Python packages](#extra-python-packages) 
+[Useful bash commands](#useful-bash-commands) 
 [Setting up SSH keys](#ssh-keys)  
-[MATLAB Compiler Runtime](#matlab-compiler-runtime)  
-[Extra Python packages](#extra-python-packages)   
+[MATLAB Compiler Runtime](#matlab-compiler-runtime)     
 [Cloning &Uacute;aMITgcm](#cloning-&uacute;amitgcm)   
 [Variables and modules for MITgcm](#variables-and-modules-for-mitgcm)   
 [Enabling access to development experiments](#development-experiments)
@@ -23,15 +23,26 @@ You might find it useful to add a symbolic link to your `/work` partition in you
 
 ***
 
+# Extra Python packages
+
+Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using the instructions provided [here](https://docs.archer2.ac.uk/user-guide/python/). In particular, you will need to set up your virtual python environment, and install the packages using `python -m pip install xmitgcm` and `python -m pip install MITgcmutils`. If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will also need the Python packages xarray and netCDF4. You can do a local install with `python -m pip install xarray` and `python -m pip install netcdf4`. It might also be good to source the virtual python environment at login, by adding a line to your .bashrc file, as detailed [here](#useful-bash-commands).
+
+***
+
 # Useful bash commands
 Consider adding the following variables and shortcuts to your `$HOME/.bashrc` file
 * A variable to access the top directory of the work partition:  
 `export WORK=/work/n02/n02/$LOGNAME`
 
-* Deal with general python stuff:  
-`export PYTHONUSERBASE=$WORK/.local`  
+* Load the python modules at login by adding the following line to your `$HOME/.bashrc` file: 
+`module load cray-python` 
+Alternatively, you can load the modules whenever you run &Uacute;aMITgcm. 
+
+Then add the following lines to deal with general python stuff:  
+: `source /work/t01/t01/auser/myvenv/bin/activate`.`export PYTHONUSERBASE=$WORK/.local`  
 `export PATH=$PYTHONUSERBASE/bin:$PATH`  
 `export PYTHONPATH=$PYTHONUSERBASE/lib/python3.8/site-packages:$PYTHONPATH`
+Note that 
 
 * Some useful shortcuts to check job status, account status and disk quota:  
 `alias qtop='squeue -u $LOGNAME -o "%.10j %.8i %.9P %.5D %.10T %.8M %.11l"'`   
@@ -60,12 +71,6 @@ To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;
 `./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2021a -tmpdir /work/n02/n02/$LOGNAME/tmp`  
 This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas Ua only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2021a_installer_input.txt](files/mcr_R2021a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
 `./install -inputFile $PWD/mcr_R2021a_installer_input.txt`
-
-***
-
-# Extra Python packages
-
-Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using the instructions provided [here](https://docs.archer2.ac.uk/user-guide/python/). In particular, you will need to set up your virtual python environment, and install the packages using `python -m pip install xmitgcm` and `python -m pip install MITgcmutils`. If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will also need the Python packages xarray and netCDF4. You can do a local install with `python -m pip install xarray` and `python -m pip install netcdf4`. It might also be good to source the virtual python environment at login, by adding a line to your .bashrc file: `source /work/t01/t01/auser/myvenv/bin/activate`.
 
 ***
 
