@@ -88,7 +88,7 @@ If you accidentally update all submodules (MITgcm,...) to the latest version, th
 
 ***
 
-# Variables and modules for MITgcm
+<!--- Variables and modules for MITgcm
 
 Specific information on how to compile and run MITgcm on ARCHER2 can be found [here](https://docs.archer2.ac.uk/research-software/mitgcm/). In particular, note that you are advised to set the environmental variables
 
@@ -104,7 +104,7 @@ and load the programming and NetCDF modules
 `module load cray-hdf5-parallel`   
 `module load cray-netcdf-hdf5parallel`
 
-It is best to execute the above commands in a separate script prior to building and/or starting a slurm job to run the model. An example can be found in the `example/MISOMIP_999/run_mitgcm/scripts` folder in the archer2 branch.
+It is best to execute the above commands in a separate script prior to building and/or starting a slurm job to run the model. An example can be found in the `example/MISOMIP_999/run_mitgcm/scripts` folder in the archer2 branch.--->
 
 ***
 
