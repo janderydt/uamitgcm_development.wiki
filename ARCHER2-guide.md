@@ -9,7 +9,7 @@
 [Setting up SSH keys](#ssh-keys)  
 [MATLAB Compiler Runtime](#matlab-compiler-runtime)     
 [Cloning &Uacute;aMITgcm](#cloning-&uacute;amitgcm)
-<!--- [Variables and modules for MITgcm](#variables-and-modules-for-mitgcm) --->. 
+<!--- [Variables and modules for MITgcm](#variables-and-modules-for-mitgcm) --->
 [Enabling access to development experiments](#development-experiments)
 
 ***
