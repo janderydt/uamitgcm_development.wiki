@@ -41,7 +41,7 @@ Alternatively, you can load the modules and source the environment each time you
 Then add the following lines to deal with general python stuff:  
 `export PYTHONUSERBASE=$WORK/.local`  
 `export PATH=$PYTHONUSERBASE/bin:$PATH`  
-`export PYTHONPATH=$PYTHONUSERBASE/lib/python3.9/site-packages:$PYTHONPATH`
+`export PYTHONPATH=$PYTHONUSERBASE/lib/python3.9/site-packages:$PYTHONPATH`. 
 Note that you will need to adjust the last line depending on your version of python. Version 3.9 works fine.
 
 * Some useful shortcuts to check job status, account status and disk quota:  
