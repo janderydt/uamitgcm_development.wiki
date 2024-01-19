@@ -69,8 +69,9 @@ To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;
 * If you have an active X-window, run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2023b` as the installation directory
 * If you do not have an active X-window to interact with MATLAB dialog boxes, installation can be done in silent mode. There are several options. The default command is:  
 `./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2023b -tmpdir /work/n02/n02/$LOGNAME/tmp`  
-This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas &Uacute;a only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2023b_installer_input.txt](files/mcr_R2023b_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
+This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas &Uacute;a only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2023b_installer_input.txt](files/13991254/mcr_R2023a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
 `./install -inputFile $PWD/mcr_R2023b_installer_input.txt`
+[mcr_R2023a_installer_input.txt](https://github.com/janderydt/UaMITgcm_development/)
 
 ***
 
