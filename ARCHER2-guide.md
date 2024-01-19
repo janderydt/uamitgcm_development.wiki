@@ -58,19 +58,19 @@ The &Uacute;aMITgcm source code and example configuration are stored on [GitHub]
 
 # MATLAB Compiler Runtime
 
-To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). The following steps will guide you through the installation of MCRv2021a on ARCHER2, which is compatible with the &Uacute;a master code up to April 2021. (Note: the ARCHER2 libraries will also support more recent versions of Matlab. You can check [here](https://uk.mathworks.com/products/compiler/matlab-runtime.html) for the path to the appropriate release.) 
+To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). The following steps will guide you through the installation of MCRv2023b on ARCHER2, which is compatible with the &Uacute;a beta branch. Note that the ARCHER2 libraries might also support older versions of Matlab. This would only be advised if your &Uacute;a code relies on an older release. You can check [here](https://uk.mathworks.com/products/compiler/matlab-runtime.html) for the path to the appropriate release.  
 
 ### Installation:  
 * Download and unzip the MATLAB Runtime installation package:  
-`wget "https://ssd.mathworks.com/supportfiles/downloads/R2021a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip" $HOME/`     
-`unzip $HOME/MATLAB_Runtime_R2021a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
+`wget "https://ssd.mathworks.com/supportfiles/downloads/R2023b/Release/5/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2023b_Update_5_glnxa64.zip" $HOME/`     
+`unzip $HOME/MATLAB_Runtime_R2023b_Update_5_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
 * Make a new installation directory:  
-`mkdir /work/n02/n02/$LOGNAME/MCR_2021a`  
-* If you have an active X-window, run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2021a` as the installation directory
+`mkdir /work/n02/n02/$LOGNAME/MCR_2023b`  
+* If you have an active X-window, run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2023b` as the installation directory
 * If you do not have an active X-window to interact with MATLAB dialog boxes, installation can be done in silent mode. There are several options. The default command is:  
-`./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2021a -tmpdir /work/n02/n02/$LOGNAME/tmp`  
-This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas Ua only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2021a_installer_input.txt](files/mcr_R2021a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
-`./install -inputFile $PWD/mcr_R2021a_installer_input.txt`
+`./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2023b -tmpdir /work/n02/n02/$LOGNAME/tmp`  
+This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas &Uacute;a only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2023b_installer_input.txt](files/mcr_R2023b_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
+`./install -inputFile $PWD/mcr_R2023b_installer_input.txt`
 
 ***
 
