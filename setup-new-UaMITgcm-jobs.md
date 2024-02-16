@@ -9,7 +9,7 @@ Set some variables specific to your filesystem (all within the `MISOMIP_001` dir
 #### For Compile-Machine:
 compile_ua.sh: MATLAB_PATH, REPO_DIR, UA_BUILD, UA_SOURCE
 #### For Run-Machine:
-mitgcm_run/scripts/compile.sh: MIT_SOURCE   
+mitgcm_run/scripts/case_setup: MITGCM_ROOTDIR   
 run_coupler.sh: REPO_DIR, MIT_SOURCE   
 run_ua.sh: MCR   
 config_options.py: expt_name, work_dir, budget_code
@@ -27,7 +27,7 @@ Go to Compile-Machine.
 `./compile_ua.sh`   
 `scp Ua <Run-Machine>:<path_to_UaMITgcm>/cases/MISOMIP_001/ua_run/`      
 Go back to Run-Machine.   
-`cp MISOMIP_999-RestartFile.mat ua_run/MISOMIP_001-RestartFile.mat`   
+`cp ua_custom/MISOMIP_999-RestartFile.mat ua_run/MISOMIP_001-RestartFile.mat`   
 (note this will get overwritten during simulations.)
 
 ### 5. Run the model:
