@@ -39,8 +39,8 @@ Consider adding the following variables and shortcuts to your `$HOME/.bashrc` fi
 * A variable to access the top directory of the work partition:  
 `export WORK=/work/n02/n02/$LOGNAME`
 
-* A line to load the python modules and personal environment. 
-`module load cray-python`.  
+* A line to load the python modules and personal environment.  
+`module load cray-python`.   
 `source /work/n02/n02/$LOGNAME/path_to_your_environment/bin/activate`.  
 Alternatively, you can load the modules and source the environment each time you run &Uacute;aMITgcm.  
 Then add the following lines to deal with general python stuff:  
