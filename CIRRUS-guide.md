@@ -1,4 +1,4 @@
-:warning:  **Answers to all your ARCHER2 questions are most likely found on the [documentation pages](https://docs.cirrus.ac.uk/user-guide/introduction/).**
+:warning:  **Answers to all your CIRRUS questions are most likely found on the [documentation pages](https://docs.cirrus.ac.uk/user-guide/introduction/).**
 
 *** 
 
@@ -20,28 +20,33 @@
 ***
 
 # Storage space
-When you log in to ARCHER2, the default directory will be `/home/n02/n02/$LOGNAME`. This space is backed up, but storage is limited. Only use this for important files or local software installs. You can use `cd $HOME` to navigate to your home directory.
+When you log in to CIRRUS, the default directory will be `/home/n02/n02/$LOGNAME`. This space is backed up, but storage is limited. Only use this for important files or local software installs. You can use `cd $HOME` to navigate to your home directory.
 
-Model code that is stored elsewhere (github, ...), model input files and model output are best stored in the `/work` partition: `/work/n02/n02/$LOGNAME`. Note that this space is not backed up.
+Model code that is stored elsewhere (github, ...), model input files and model output are best stored in the `/epccfs` partition (this is the equivalent to /work on ARCHER2): `/epccfs/n02/n02/$LOGNAME`. Note that this space is not backed up.
 
-You might find it useful to add a symbolic link to your `/work` partition in your `/home` directory: `ln -s /work/n02/n02/$LOGNAME /home/n02/n02/$LOGNAME/work`. This allows you to access your work partition through `cd $HOME/work`.
+You might find it useful to add a symbolic link to your `/epccfs` partition in your `/home` directory: `ln -s /epccfs/n02/n02/$LOGNAME /home/n02/n02/$LOGNAME/work`. This allows you to access your work partition through `cd $HOME/work`.
 
 ***
 
 # Extra Python packages
 
-Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using the instructions provided [here](https://docs.archer2.ac.uk/user-guide/python/). In particular, you will need to set up your virtual python environment, and install the packages using `python -m pip install xmitgcm` and `python -m pip install MITgcmutils`. If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will also need the Python packages xarray and netCDF4. You can do a local install with `python -m pip install xarray` and `python -m pip install netcdf4`. It might also be good to source the virtual python environment at login, by adding a line to your `.bashrc` file, as detailed [here](#useful-bash-commands).
+Certain &Uacute;aMITgcm features require python packages that do not come with the default Cray distribution. Install xmitgcm and MITgcmutils using the instructions provided [here](https://docs.cirrus.ac.uk/user-guide/python/#installing-your-own-python-packages-with-pip). In particular, you will need to set up your virtual python environment, and install the packages using `python -m pip install xmitgcm` and `python -m pip install MITgcmutils`. If you are using xmitgcm to convert your MITgcm output from binary to NetCDF, you will also need the Python packages xarray and netCDF4. You can do a local install with `python -m pip install xarray` and `python -m pip install netcdf4`. It might also be good to source the virtual python environment at login, by adding a line to your `.bashrc` file, as detailed [here](#useful-bash-commands).
 
 ***
 
 # Useful bash commands
+Cirrus does not currently read the $HOME/.bashrc file, but it does read the $HOME/.bash_profile file, so, if you wish to read a $HOME/.bashrc file, you can add the following to your $HOME/.bash_profile file (or create one, if it doesn't exist):
+`if [ -f $HOME/.bashrc ]; then`
+`        . $HOME/.bashrc`
+`fi`
+
 Consider adding the following variables and shortcuts to your `$HOME/.bashrc` file
 * A variable to access the top directory of the work partition:  
-`export WORK=/work/n02/n02/$LOGNAME`
+`export WORK=/epccfs/n02/n02/$LOGNAME`
 
 * A line to load the python modules and personal environment.  
 `module load cray-python`.   
-`source /work/n02/n02/$LOGNAME/path_to_your_environment/bin/activate`.  
+`source /epccfs/n02/n02/$LOGNAME/path_to_your_environment/bin/activate`.  
 Alternatively, you can load the modules and source the environment each time you run &Uacute;aMITgcm.  
 Then add the following lines to deal with general python stuff:  
 `export PYTHONUSERBASE=$WORK/.local`  
@@ -52,7 +57,7 @@ Note that you will need to adjust the last line depending on your version of pyt
 * Some useful shortcuts to check job status, account status and disk quota:  
 `alias qtop='squeue -u $LOGNAME -o "%.10j %.8i %.9P %.5D %.10T %.8M %.11l"'`   
 `alias accounts='sacctmgr show assoc where user=$LOGNAME format=account%20,user'`  
-`alias quota='lfs quota -h -u $LOGNAME $WORK'`  
+`alias quota='df -h PWD'`  
 
 ***
 # SSH keys
@@ -63,20 +68,20 @@ The &Uacute;aMITgcm source code and example configuration are stored on [GitHub]
 
 # MATLAB Compiler Runtime
 
-To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). The following steps will guide you through the installation of MCRv2023b on ARCHER2, which is compatible with the &Uacute;a beta branch. Note that the ARCHER2 libraries might also support older versions of Matlab. This would only be advised if your &Uacute;a code relies on an older release. You can check [here](https://uk.mathworks.com/products/compiler/matlab-runtime.html) for the path to the appropriate release.  
+To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). The following steps will guide you through the installation of MCRv2025a on CIRRUS, which is compatible with the &Uacute;a beta branch. Note that the CIRRUS libraries might also support older/newer versions of Matlab. This would only be advised if your &Uacute;a code relies on an older/newer release. You can check [here](https://uk.mathworks.com/products/compiler/matlab-runtime.html) for the path to the appropriate release.  
 
 ### Installation:  
 * Download and unzip the MATLAB Runtime installation package:  
-`wget "https://ssd.mathworks.com/supportfiles/downloads/R2023b/Release/5/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2023b_Update_5_glnxa64.zip" $HOME/`     
-`unzip $HOME/MATLAB_Runtime_R2023b_Update_5_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
+`wget "https://ssd.mathworks.com/supportfiles/downloads/R2025a/Release/1/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2025a_Update_1_glnxa64.zip" $HOME/`     
+`unzip $HOME/MATLAB_Runtime_R2025a_Update_1_glnxa64.zip -d $HOME/MATLAB_Runtime_temp`  
 * Make a new installation directory:  
-`mkdir /work/n02/n02/$LOGNAME/MCR_2023b`  
-* If you have an active X-window, run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/work/n02/n02/$LOGNAME/MCR_2023b` as the installation directory
+`mkdir /epccfs/n02/n02/$LOGNAME/MCR_2025a`  
+* If you have an active X-window, run `./install` (no `sudo` needed) from `$HOME/MATLAB_Runtime_temp` and specify `/epccfs/n02/n02/$LOGNAME/MCR_2025a` as the installation directory
 * If you do not have an active X-window to interact with MATLAB dialog boxes, installation can be done in silent mode. There are several options. The default command is:  
-`./install -mode silent -agreeToLicense yes -destinationFolder /work/n02/n02/$LOGNAME/MCR_2023b -tmpdir /work/n02/n02/$LOGNAME/tmp`  
-This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas &Uacute;a only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2023b_installer_input.txt](https://github.com/janderydt/UaMITgcm_development/wiki/files/mcr_R2023b_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
+`./install -mode silent -agreeToLicense yes -destinationFolder /epccfs/n02/n02/$LOGNAME/MCR_2025a -tmpdir /epccfs/n02/n02/$LOGNAME/tmp`  
+This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas &Uacute;a only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2025a_installer_input.txt](https://github.com/janderydt/UaMITgcm_development/wiki/files/mcr_R2025a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
 `./install -inputFile $PWD/mcr_R2023b_installer_input.txt`. 
-* You can remove `MATLAB_Runtime_R2023b_Update_5_glnxa64.zip` and `$HOME/MATLAB_Runtime_temp`
+* You can remove `MATLAB_Runtime_R2025a_Update_1_glnxa64.zip` and `$HOME/MATLAB_Runtime_temp`
 
 ***
 
