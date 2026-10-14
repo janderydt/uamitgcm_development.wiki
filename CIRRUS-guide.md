@@ -1,4 +1,4 @@
-:warning:  **Answers to all your ARCHER2 questions are most likely found on the [documentation pages](https://docs.archer2.ac.uk/).**
+:warning:  **Answers to all your ARCHER2 questions are most likely found on the [documentation pages](https://docs.cirrus.ac.uk/user-guide/introduction/).**
 
 *** 
 
