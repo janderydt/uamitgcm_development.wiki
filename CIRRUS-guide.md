@@ -62,13 +62,13 @@ Note that you will need to adjust the last line depending on your version of pyt
 ***
 # SSH keys
 
-The &Uacute;aMITgcm source code and example configuration are stored on [GitHub](https://github.com/knaughten/UaMITgcm). The easiest way to work with GitHub repositories on ARCHER2 is through SSH. You will need to generate an SSH key on ARCHER2 and add it to the ssh-agent first. Follow instructions on the [GitHub website](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) if you are unsure how to do that (be careful to follow the Linux instructions). Then add the newly generated SSH public key to your GitHub account following instructions [here](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account). Note that you won't be able to install xclip as instructed in step 1, so just navigate to the `~\.ssh` folder and use `vim` (or any other favourite editing tool) to copy the content of the public key to your clipboard and across to GitHub.
+The &Uacute;aMITgcm source code and example configuration are stored on [GitHub](https://github.com/knaughten/UaMITgcm). The easiest way to work with GitHub repositories on CIRRUS is through SSH. You will need to generate an SSH key on CIRRUS and add it to the ssh-agent first. Follow instructions on the [GitHub website](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) if you are unsure how to do that (be careful to follow the Linux instructions). Then add the newly generated SSH public key to your GitHub account following instructions [here](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account). Note that you won't be able to install xclip as instructed in step 1, so just navigate to the `~\.ssh` folder and use `vim` (or any other favourite editing tool) to copy the content of the public key to your clipboard and across to GitHub.
 
 *** 
 
 # MATLAB Compiler Runtime
 
-To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). The following steps will guide you through the installation of MCRv2025a on CIRRUS, which is compatible with the &Uacute;a beta branch. Note that the CIRRUS libraries might also support older/newer versions of Matlab. This would only be advised if your &Uacute;a code relies on an older/newer release. You can check [here](https://uk.mathworks.com/products/compiler/matlab-runtime.html) for the path to the appropriate release.  
+To run &Uacute;aMITgcm on CIRRUS you require a compiled version of the &Uacute;a MATLAB code and an installation of the MATLAB Compiler Runtime (MCR). The following steps will guide you through the installation of MCRv2025a on CIRRUS, which is compatible with the &Uacute;a beta branch. Note that the CIRRUS libraries might also support older/newer versions of Matlab. This would only be advised if your &Uacute;a code relies on an older/newer release. You can check [here](https://uk.mathworks.com/products/compiler/matlab-runtime.html) for the path to the appropriate release.  
 
 ### Installation:  
 * Download and unzip the MATLAB Runtime installation package:  
@@ -80,7 +80,7 @@ To run &Uacute;aMITgcm on ARCHER2 you require a compiled version of the &Uacute;
 * If you do not have an active X-window to interact with MATLAB dialog boxes, installation can be done in silent mode. There are several options. The default command is:  
 `./install -mode silent -agreeToLicense yes -destinationFolder /epccfs/n02/n02/$LOGNAME/MCR_2025a -tmpdir /epccfs/n02/n02/$LOGNAME/tmp`  
 This is rather wasteful on disk space because it will install all the toolboxes you are licensed for, whereas &Uacute;a only requires the core MATLAB install. (Note: the Optimization and Machine Learning toolboxes might be required for optional features.) To limit the silent install to the required toolboxes only, download and save [mcr_R2025a_installer_input.txt](https://github.com/janderydt/UaMITgcm_development/wiki/files/mcr_R2025a_installer_input.txt) in your `$HOME/MATLAB_Runtime_temp` directory, edit the file to reflect the path of your destinationFolder, and use the following command to execute the install:  
-`./install -inputFile $PWD/mcr_R2023b_installer_input.txt`. 
+`./install -inputFile $PWD/mcr_R2025a_installer_input.txt`. 
 * You can remove `MATLAB_Runtime_R2025a_Update_1_glnxa64.zip` and `$HOME/MATLAB_Runtime_temp`
 
 ***
@@ -88,10 +88,10 @@ This is rather wasteful on disk space because it will install all the toolboxes 
 # Cloning &Uacute;aMITgcm
 
 Once you have set up your [SSH keys](#ssh-keys), you can clone the &Uacute;aMITgcm repository into an appropriate local folder as follows:  
-`git clone -b archer2 --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
-An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_archer2`. Note that this command clones the archer2 branch. The master branch contains other example setups that were created for simulations on ARCHER, but these are currently incompatible with ARCHER2. Note that the recursive clone will automatically add a range of &Uacute;a and MITgcm releases as submodules to your git directory. Example experiments will require different releases, as shown in [this Table]().   
+`git clone -b cirrus --recursive git@github.com:knaughten/UaMITgcm.git local_dir`
+An appropriate local directory could be `/epccfs/n02/n02/$LOGNAME/uamitgcm`. Note that this command clones the cirrus branch. Note that the recursive clone will automatically add a range of &Uacute;a and MITgcm releases as submodules to your git directory. Example experiments will require different releases, as shown in [this Table]().   
 
-Once you cloned the &Uacute;aMITgcm repository, you will need to update the `mitgcm_python` and (when applicable) `xmitgcm` submodules, which are linked in the tools folder. From your local &Uacute;aMITgcm directory (e.g. `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_archer2`), run   
+Once you cloned the &Uacute;aMITgcm repository, you will need to update the `mitgcm_python` and (when applicable) `xmitgcm` submodules, which are linked in the tools folder. From your local &Uacute;aMITgcm directory (e.g. `/epccfs/n02/n02/$LOGNAME/uamitgcm`), run   
 `git submodule update --remote tools/mitgcm_python`
 
 If you accidentally update all submodules (MITgcm,...) to the latest version, then just cd into each submodule that's tied to a particular commit, get the specific commit hash from the GitHub links, and then run `git checkout abcdefgh` where abcdefgh is the commit hash.
@@ -100,13 +100,13 @@ If you accidentally update all submodules (MITgcm,...) to the latest version, th
 
 <!--- Variables and modules for MITgcm
 
-Specific information on how to compile and run MITgcm on ARCHER2 can be found [here](https://docs.archer2.ac.uk/research-software/mitgcm/). In particular, note that you are advised to set the environmental variables
+Specific information on how to compile and run MITgcm on CIRRUS is not yet available. However, note that you are advised to set the environmental variables, for example
 
 `export MITGCM_ROOTDIR=$WORK/UaMITgcm/MITgcm_67s`   
 `export PATH=$MITGCM_ROOTDIR/tools:$PATH`   
 `export MITGCM_GENM_FLAGS= #  is replaced by create_case (may be empty)`   
 `export MITGCM_FFLAGS='' # '' is replaced by create_case (may be empty)`   
-`export MITGCM_OPT=$WORK/UaMITgcm/example/dev_linux_amd64_gfortran_archer2`
+`export MITGCM_OPT=$WORK/uamitgcm/example/dev_linux_amd64_gfortran_archer2`
  
 and load the programming and NetCDF modules
 
@@ -114,14 +114,14 @@ and load the programming and NetCDF modules
 `module load cray-hdf5-parallel`   
 `module load cray-netcdf-hdf5parallel`
 
-It is best to execute the above commands in a separate script prior to building and/or starting a slurm job to run the model. An example can be found in the `example/MISOMIP_999/run_mitgcm/scripts` folder in the archer2 branch.--->
+It is best to execute the above commands in a separate script prior to building and/or starting a slurm job to run the model. An example can be found in the `example/MISOMIP_999/run_mitgcm/scripts` folder in the cirrus branch.--->
 
 
 # Development experiments
 
 Some other experiments you might find useful:
 `git clone git@github.com:janderydt/UaMITgcm_development.git local_dir`
-An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm/uamitgcm_development`.
+An appropriate local directory could be `/work/n02/n02/$LOGNAME/uamitgcm_development`.
 
 ***
 
